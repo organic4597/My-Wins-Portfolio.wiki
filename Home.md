@@ -1,9 +1,8 @@
-Welcome to the My-Wins-Portfolio wiki!
-
 리눅스 기본 명령어 정리 
 
 ### pwd (Print Working Directory)
   - 현재 작업 중인 디렉터리의 전체 경로를 출력
+
 
 ### mkdir (Make Directory)
   - 새 디렉터리를 생성
@@ -14,6 +13,7 @@ ex)
 mkdir myfolder  
 mkdir -p a/b/c  # 중간 디렉터리까지 생성
 
+
 ### ls (List)
    - 파일/디렉터리 목록 출력
 
@@ -23,8 +23,10 @@ mkdir -p a/b/c  # 중간 디렉터리까지 생성
 -h: 사람이 읽기 쉬운 크기
 -R: 재귀적으로 하위 디렉터리까지
 
+
 ### cd (Change Directory)
   - 디렉터리 변경
+
 
 ### tree
   - 디렉터리 구조를 트리 형태로 출력
@@ -47,6 +49,7 @@ ex)
 cp file.txt backup.txt
 cp -r mydir/ backup/
 
+
 ### mv (Move)
  - 파일 또는 디렉터리를 이동하거나 이름 변경
 
@@ -64,6 +67,7 @@ mv file.txt /tmp/
 ex)
 find . -name "*.log"
 find /var -type d -name "log"
+
 
 ### rm (Remove)
   - 파일 또는 디렉터리 삭제
@@ -102,6 +106,7 @@ ex)
 ex)
 cat file.txt
 
+
 ### grep (Global Regular Expression Print)
   - 패턴이 포함된 줄 검색
 
@@ -112,6 +117,7 @@ cat file.txt
 ex)
 grep "error" logfile.txt
 grep -rin "password" /etc
+
 
 ### 리다이렉션 (Redirection)
 
@@ -124,11 +130,13 @@ ex)
 echo "hello" > hello.txt
 cat hello.txt | grep "he"
 
+
 ### less
   - 긴 파일을 페이지 단위로 읽기
 
 ex)
 less /var/log/syslog
+
 
 ### tar
   - 압축 파일 생성 및 해제 (.tar, .tar.gz)
@@ -154,6 +162,7 @@ ex)
 chmod 755 script.sh
 chmod +x run.sh  # 실행 권한 추가
 
+
 ### ps (Process Status)
   - 현재 실행 중인 프로세스 목록
 
@@ -164,6 +173,7 @@ aux: 전체 사용자 프로세스 상세히
 ex)
 ps aux | grep nginx
 
+
 ### kill
   - 프로세스 종료
 
@@ -171,10 +181,12 @@ ps aux | grep nginx
 kill 1234
 kill -9 1234  # 강제 종료
 
+
 ### watch
   - 명령어를 주기적으로 실행해 결과 모니터링
 
 watch -n 1 df -h  # 1초마다 디스크 용량 확인
+
 
 ### export
   - 환경 변수 설정
@@ -182,6 +194,7 @@ watch -n 1 df -h  # 1초마다 디스크 용량 확인
 ex)
 export PATH=$PATH:/my/custom/bin
 export EDITOR=vim
+
 
 ### alias
   - 명령어에 별칭 지정
