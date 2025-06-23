@@ -1,10 +1,10 @@
 리눅스 기본 명령어 정리 
 
-### pwd (Print Working Directory)
+## pwd (Print Working Directory)
   - 현재 작업 중인 디렉터리의 전체 경로를 출력
 
 
-### mkdir (Make Directory)
+## mkdir (Make Directory)
   - 새 디렉터리를 생성
 
 -p: 부모 디렉터리까지 한 번에 생성
@@ -14,7 +14,7 @@ mkdir myfolder
 mkdir -p a/b/c  # 중간 디렉터리까지 생성
 
 
-### ls (List)
+## ls (List)
    - 파일/디렉터리 목록 출력
 
 
@@ -24,11 +24,11 @@ mkdir -p a/b/c  # 중간 디렉터리까지 생성
 -R: 재귀적으로 하위 디렉터리까지
 
 
-### cd (Change Directory)
+## cd (Change Directory)
   - 디렉터리 변경
 
 
-### tree
+## tree
   - 디렉터리 구조를 트리 형태로 출력
 
 -L n: n 단계까지 출력
@@ -38,7 +38,7 @@ ex)
 tree -L 2
 
 
-### cp (Copy)
+## cp (Copy)
   - 파일 또는 디렉터리 복사
 
 -r: 디렉터리 복사
@@ -50,14 +50,14 @@ cp file.txt backup.txt
 cp -r mydir/ backup/
 
 
-### mv (Move)
+## mv (Move)
  - 파일 또는 디렉터리를 이동하거나 이름 변경
 
 ex)
 mv oldname.txt newname.txt
 mv file.txt /tmp/
 
-### find
+## find
   - 파일/디렉터리를 조건에 맞게 검색
 
 -name: 이름으로 검색
@@ -69,7 +69,7 @@ find . -name "*.log"
 find /var -type d -name "log"
 
 
-### rm (Remove)
+## rm (Remove)
   - 파일 또는 디렉터리 삭제
 
 -r: 디렉터리 삭제
@@ -81,7 +81,7 @@ rm file.txt
 rm -rf myfolder/
 
 
-### 시작: vi filename
+## 시작: vi filename
 
 i: 현재 위치에서 입력
 a: 다음 문자 뒤에서 입력
@@ -100,14 +100,14 @@ ex)
 :q!  # 저장하지 않고 강제 종료
 
 
-### cat (Concatenate)
+## cat (Concatenate)
   - 파일 내용 출력
 
 ex)
 cat file.txt
 
 
-### grep (Global Regular Expression Print)
+## grep (Global Regular Expression Print)
   - 패턴이 포함된 줄 검색
 
 -i: 대소문자 무시
@@ -119,7 +119,7 @@ grep "error" logfile.txt
 grep -rin "password" /etc
 
 
-### 리다이렉션 (Redirection)
+## 리다이렉션 (Redirection)
 
 >: 출력 덮어쓰기
 >>: 출력 추가
@@ -131,14 +131,14 @@ echo "hello" > hello.txt
 cat hello.txt | grep "he"
 
 
-### less
+## less
   - 긴 파일을 페이지 단위로 읽기
 
 ex)
 less /var/log/syslog
 
 
-### tar
+## tar
   - 압축 파일 생성 및 해제 (.tar, .tar.gz)
 
 -c: 생성
@@ -152,10 +152,10 @@ tar -czvf archive.tar.gz folder/
 tar -xzvf archive.tar.gz
 
 
-### ifconfig
+## ifconfig
   - 네트워크 인터페이스 설정 보기 (IPv4 등)
 
-### chmod (Change Mode)
+## chmod (Change Mode)
   - 파일 권한 변경
 
 ex)
@@ -163,7 +163,7 @@ chmod 755 script.sh
 chmod +x run.sh  # 실행 권한 추가
 
 
-### ps (Process Status)
+## ps (Process Status)
   - 현재 실행 중인 프로세스 목록
 
 -e: 모든 프로세스
@@ -188,7 +188,7 @@ kill -9 1234  # 강제 종료
 watch -n 1 df -h  # 1초마다 디스크 용량 확인
 
 
-### export
+## export
   - 환경 변수 설정
 
 ex)
@@ -196,7 +196,7 @@ export PATH=$PATH:/my/custom/bin
 export EDITOR=vim
 
 
-### alias
+## alias
   - 명령어에 별칭 지정
 
 ex)
