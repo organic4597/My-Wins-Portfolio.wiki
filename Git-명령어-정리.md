@@ -56,7 +56,7 @@ git reset --hard HEAD~1 # 최근 커밋 및 변경사항 모두 삭제
 ### git checkout
 - 브랜치나 파일을 특정 커밋 상태로 되돌리기
 ```bash
-git checkout 브랜치명
+git checkout 브랜치명 # 브랜치 변경
 git checkout -- 파일명  # 파일을 마지막 커밋 상태로 되돌림
 ```
 
