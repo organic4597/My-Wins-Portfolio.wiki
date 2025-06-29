@@ -32,6 +32,7 @@ git status
 - 커밋 히스토리 출력
 ```bash
 git log
+git log --graph [--online] #로그를 그래프로 보기 [요약해서 보기]
 ```
 
 ### git diff
